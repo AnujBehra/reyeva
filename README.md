@@ -14,50 +14,7 @@ Production-ready AI-powered modules for sustainable e-commerce, built as part of
 
 ---
 
-## 🏗️ Architecture Overview
 
-```
-reyeva/
-├── app/
-│   ├── main.py                  # FastAPI application entry point
-│   ├── config.py                # Environment-based configuration
-│   ├── database.py              # Database setup (SQLAlchemy + SQLite)
-│   ├── models/                  # SQLAlchemy ORM models
-│   │   ├── product.py           # Product, Category, Tag models
-│   │   ├── proposal.py          # B2B Proposal models
-│   │   ├── impact.py            # Impact report models (outlined)
-│   │   └── conversation.py      # WhatsApp conversation logs (outlined)
-│   ├── schemas/                 # Pydantic request/response schemas
-│   │   ├── product.py
-│   │   ├── proposal.py
-│   │   ├── impact.py
-│   │   └── conversation.py
-│   ├── services/                # Business logic layer
-│   │   ├── category_service.py  # Category & tag business logic
-│   │   ├── proposal_service.py  # B2B proposal business logic
-│   │   ├── impact_service.py    # Impact reporting logic (outlined)
-│   │   └── whatsapp_service.py  # WhatsApp bot logic (outlined)
-│   ├── ai/                      # AI layer (separated from business logic)
-│   │   ├── client.py            # OpenAI client wrapper
-│   │   ├── prompts/             # Prompt templates
-│   │   │   ├── category.py
-│   │   │   └── proposal.py
-│   │   └── logger.py            # Prompt + response logging
-│   └── routers/                 # API route handlers
-│       ├── categories.py
-│       ├── proposals.py
-│       ├── impact.py
-│       └── whatsapp.py
-├── tests/                       # Unit & integration tests
-│   ├── test_category_service.py
-│   ├── test_proposal_service.py
-│   └── test_api.py
-├── seed_data/                   # Seed data for categories
-│   └── categories.json
-├── requirements.txt
-├── .env.example
-└── README.md
-```
 
 ### Design Principles
 
