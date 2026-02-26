@@ -1,0 +1,36 @@
+{
+  "categories": [
+    "Personal Care",
+    "Home & Kitchen",
+    "Food & Beverages",
+    "Clothing & Apparel",
+    "Office & Stationery",
+    "Packaging & Bags",
+    "Cleaning & Laundry",
+    "Garden & Outdoor",
+    "Baby & Kids",
+    "Pet Care",
+    "Health & Wellness",
+    "Travel & Accessories",
+    "Electronics & Gadgets",
+    "Beauty & Cosmetics",
+    "Crafts & DIY"
+  ],
+  "sustainability_filters": [
+    "plastic-free",
+    "compostable",
+    "biodegradable",
+    "vegan",
+    "cruelty-free",
+    "recycled",
+    "organic",
+    "fair-trade",
+    "locally-sourced",
+    "zero-waste",
+    "reusable",
+    "carbon-neutral",
+    "non-toxic",
+    "water-saving",
+    "energy-efficient"
+  ]
+}
